@@ -1,0 +1,20 @@
+===================================================
+                FACTURE OFFICIELLE                 
+===================================================
+Date/Heure : 21/06/2026 16:47
+Client     : kenedy feranova
+---------------------------------------------------
+Désignation Article    | Qté  | Total HT (XOF)  
+---------------------------------------------------
+un ballon              | 1    | 6,500           
+un ordi fin            | 2    | 300,000         
+---------------------------------------------------
+Total Global HT : 306,500 XOF
+TVA (18%)       : 55,170 XOF
+TOTAL TTC       : 361,670 XOF
+===================================================
+Merci pour votre confiance !
+Modèle réutilisable pour intégration Word.
+
+
+comment sauvegarder des truc sur google drive application & autres et prendre le lien pour l'insere dans mon code html afin que lorsq'un clique sur le lien on télécharge directement l'apk idem pour les photos et vidéos au lieu de tous mettre  dans le dossier avec lequel je travail pour le surchager  

@@ -1,0 +1,16 @@
+===================================================
+                FACTURE OFFICIELLE                 
+===================================================
+Date/Heure : 22/06/2026 14:01
+Client     : savane adja mariam
+---------------------------------------------------
+Désignation Article    | Qté  | Total HT (XOF)  
+---------------------------------------------------
+un ballon              | 1    | 6,000           
+---------------------------------------------------
+Total Global HT : 6,000 XOF
+TVA (18%)       : 1,080 XOF
+TOTAL TTC       : 7,080 XOF
+===================================================
+Merci pour votre confiance !
+Modèle réutilisable pour intégration Word.
